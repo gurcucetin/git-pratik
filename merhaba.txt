@@ -1,1 +1,2 @@
-Merhaba ben Gurcu. Bugun Git ogreniyorum 
+Merhaba ben Gurcu. Bugun Git ogreniyorum
+Bugun Gun 5. GitHub'a push ogrenecegim.
