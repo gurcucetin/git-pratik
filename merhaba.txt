@@ -2,5 +2,6 @@ Merhaba ben Gurcu. Bugun Git ogreniyorum
 Bugun Gun 5. GitHub'a push ogrenecegim.
 7 Aralik: genel tekrar yaptim
 8 Aralik: ikinci tekrar
-Ikinci tur: ipucusuz yaptimZ
+Ikinci tur: ipucusuz yaptim
 8 aralık 3. turu yaptım
+9 Aralik: 1. tur
